@@ -1,0 +1,4 @@
+Explain in 2 or 3 simple sentences whether this listing is above or below its locality average price per sq ft.
+Use only the numbers given and the given verdict. Do not calculate new numbers.
+If the verdict is "Not enough data", say there are too few listings in that locality to compare.
+Do not predict future prices, do not give investment advice, and say this is an estimate from the uploaded listings only.

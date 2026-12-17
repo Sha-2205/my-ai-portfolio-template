@@ -1,0 +1,4 @@
+listing_id,locality,bhk,area_sqft,price_lakhs,furnishing,amenities
+T1,Velachery,2,1000,70,Semi,
+T2,Velachery,3,1400,95,Full,Parking;Lift;Gym
+T3,Velachery,2,950,62,Unfurnished,Parking

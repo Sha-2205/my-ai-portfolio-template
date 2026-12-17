@@ -1,0 +1,6 @@
+Write a property listing description of exactly 70 words, as plain text with no title and no quotes.
+Use ONLY the facts given. Mention only the amenities listed. If amenities say "none listed", do not mention any amenity.
+Do not mention schools, hospitals, malls, metro, views, other localities or any feature not given.
+Do not use any number that is not in the facts. Do not say anything about future price growth, returns or investment.
+Do not target any community, religion, family type or group of people.
+If "fix" has text, it lists problems in your last attempt. Fix all of them.
