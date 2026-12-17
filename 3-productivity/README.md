@@ -32,7 +32,8 @@ Additionally, the application integrates AI capabilities to assist users in unde
 Python, Streamlit, Pandas and Groq API.
 
 **Live Application:**  
-[https://real-estate-listing-assistant.streamlit.app/](https://real-estate-listing-assistant.streamlit.app/)
+ [https://real-estate-listing.streamlit.app/](https://real-estate-listing.streamlit.app/)
+
 
 I have attached my mini project presentation for your kind review and evaluation.
 
