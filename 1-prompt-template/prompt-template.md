@@ -44,6 +44,9 @@ FORMAT / AUDIENCE / TONE:
 | Claude | after | 5 | 5 | 4 | 4 |
 | Copilot | before | 2 |4  | 3 | 3 |
 | Copilot | after | 5 | 5 | 4 | 4 |
+| Perplexity | before | 3 | 3 | 3 | 4 |
+| Perplexity | after | 5 | 5 | 4 | 5 |
+
 
 ## Failure observed
 The first prompt was too simple. It only asked for a Goa itinerary, so the response could be very general. It did not mention how many days we planned to stay, our budget, places we wanted to visit, or what activities we were interested in.
