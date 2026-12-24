@@ -1,0 +1,14 @@
+
+# Real Estate Listing Assistant 
+
+## Project Summary
+
+The **Real Estate Listing Assistant** is a Generative AI-based application designed to simplify property discovery and improve the way real estate listings are presented. It helps prospective buyers identify suitable properties based on their preferences while enabling the creation of informative and accurate property descriptions. Instead of depending entirely on traditional search filters, users can describe their requirements in natural language, making the property search process more flexible and convenient.
+
+Built using Python, Streamlit, Pandas and the Groq API, the application works with a structured property dataset containing details such as listing ID, locality, BHK configuration, built-up area, price, furnishing status and available amenities. Using Large Language Models (LLMs), it interprets user requirements and extracts important search criteria, including preferred location, budget, property size and amenities. These requirements are then processed using Pandas to filter the available listings and identify suitable matches. The application also calculates the price per square foot for individual properties and determines locality-wise average prices, helping users compare properties and understand their relative pricing.
+
+Another key feature is the AI-based property description generator, which creates approximately 70-word descriptions for selected listings by highlighting their specifications, pricing and available amenities. The generated descriptions are based strictly on the information provided in the corresponding property records, preventing unsupported claims or invented features. Users can conveniently copy the generated descriptions for further use. Additionally, the application provides price comparisons against locality averages, offering useful insights when evaluating different property options.
+
+Factual accuracy and responsible AI usage are important aspects of the application. Numerical calculations and property filtering are handled through structured data processing rather than relying on AI-generated results. The system avoids misleading claims about future property price appreciation or investment returns, discriminatory language and the inclusion of unverified information. It also incorporates dataset validation, error handling and appropriate responses for invalid inputs or situations where no matching properties are available.
+
+By combining natural-language understanding, structured data processing and Generative AI, the Real Estate Listing Assistant demonstrates how LLM-based applications can address practical challenges in the real estate domain. Its primary objective is to make property discovery more accessible, property comparisons more informative and listing descriptions more consistent, accurate and useful.
