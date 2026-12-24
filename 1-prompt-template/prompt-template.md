@@ -46,6 +46,8 @@ FORMAT / AUDIENCE / TONE:
 | Copilot | after | 5 | 5 | 4 | 4 |
 | Perplexity | before | 3 | 3 | 3 | 4 |
 | Perplexity | after | 5 | 5 | 4 | 5 |
+| DeepSeek | before | 3 | 2 | 3 | 3 |
+| DeepSeek | after | 5 | 5 | 4 | 4 |
 
 
 ## Failure observed
